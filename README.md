@@ -549,8 +549,8 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND...
 ## 📞 Support & Contact
 
 - **Issues**: Open a GitHub issue
-- **Email**: your.email@example.com
-- **LinkedIn**: linkedin.com/in/yourprofile
+- **Email**: Shubhamjhanjhot333k@gmail.com
+- **LinkedIn**: https://www.linkedin.com/in/shubham-kumar-565040253/
 - **Portfolio**: yourportfolio.com
 
 ---
