@@ -296,39 +296,6 @@ ai-bi-query-agent/
 
 ---
 
-## 📝 Resume Bullet Points
-
-### Ready-to-Copy Resume Points:
-
-```
-🚀 Technical Achievement:
-"Built a production-grade AI Business Intelligence agent using LangChain and 
-Groq LLM that converts natural language questions into SQL queries with 
-95%+ accuracy, reducing data analysis time by 90%"
-
-📊 Impact Metrics:
-"Developed an interactive Streamlit dashboard processing 10,000+ row datasets 
-with auto-generated Plotly visualizations, serving 4+ analysis modules 
-(EDA, AI Chat, Query History, Data Insights)"
-
-🤖 AI/ML Integration:
-"Implemented a LangChain SQLDatabaseChain with Llama3-70B model for 
-secure, read-only natural language to SQL conversion with intelligent 
-schema detection and error handling"
-
-💾 Full-Stack Development:
-"Engineered end-to-end data pipeline: CSV upload → SQLAlchemy in-memory DB → 
-AI query generation → auto-visualization → PDF/CSV/PNG export functionality"
-
-🎨 UI/UX Design:
-"Designed modern gradient UI with responsive layout, loading animations, 
-and professional dashboard components meeting 2024 design standards"
-
-🚀 Deployment:
-"Successfully deployed to Streamlit Cloud with environment variable 
-management, enabling global access to the BI tool"
-```
-
 ### Skills Demonstrated:
 - **Python Development**: Advanced OOP, error handling, type hints
 - **AI/ML Integration**: LLM prompting, chain-of-thought reasoning
