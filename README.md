@@ -123,8 +123,8 @@ This project demonstrates:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/ai-bi-query-agent.git
-cd ai-bi-query-agent
+git clone https://github.com/shubham333k/AI-BI-Query.git
+cd AI-BI-Query
 
 # 2. Create virtual environment (recommended)
 python -m venv venv
@@ -237,7 +237,7 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://github.com/yourusername/ai-bi-query-agent.git
+git remote add origin https://github.com/shubham333k/AI-BI-Query.git
 git push -u origin main
 ```
 
@@ -246,7 +246,7 @@ git push -u origin main
 3. **Sign in** with GitHub
 
 4. **Click "New App"**:
-   - Repository: `yourusername/ai-bi-query-agent`
+   -Repository: shubham333k/AI-BI-Query
    - Branch: `main`
    - Main file path: `app.py`
 
@@ -518,7 +518,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND...
 - **Issues**: Open a GitHub issue
 - **Email**: Shubhamjhanjhot333k@gmail.com
 - **LinkedIn**: https://www.linkedin.com/in/shubham-kumar-565040253/
-- **Portfolio**: yourportfolio.com
+
 
 ---
 
