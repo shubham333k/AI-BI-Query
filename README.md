@@ -517,7 +517,7 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND...
 
 - **Issues**: Open a GitHub issue
 - **Email**: Shubhamjhanjhot333k@gmail.com
-- **LinkedIn**: https://www.linkedin.com/in/shubham-kumar-565040253/
+- **LinkedIn**: (https://www.linkedin.com/in/shubhamkumar-aiml/)
 
 
 ---
